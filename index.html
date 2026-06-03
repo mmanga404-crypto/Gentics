@@ -1,0 +1,466 @@
+Here is an HTML document that provides student-centered teaching methods for the Form Four Genetics concept, based on the Tanzania syllabus.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Student-Centred Genetics Teaching | Tanzania Form 4 Biology</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f0f7e8;
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.5;
+            color: #1e2f1c;
+            padding: 1.5rem;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 32, 0, 0.15);
+            overflow: hidden;
+            padding: 1.8rem 2rem 2.5rem;
+        }
+
+        /* header & school identity */
+        .header {
+            border-bottom: 4px solid #2c7a2e;
+            margin-bottom: 1.8rem;
+            padding-bottom: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .title-section h1 {
+            font-size: 1.9rem;
+            color: #1b4d1a;
+            letter-spacing: -0.3px;
+        }
+
+        .title-section h2 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #2c6e2a;
+            margin-top: 0.25rem;
+        }
+
+        .school-badge {
+            background: #eaf7e6;
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+            font-weight: 600;
+            color: #1b5e1a;
+            font-size: 1rem;
+            box-shadow: inset 0 0 0 1px #bddbad;
+        }
+
+        .syllabus-note {
+            background: #fef9e3;
+            border-left: 6px solid #f4b942;
+            padding: 0.9rem 1.2rem;
+            border-radius: 20px;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+
+        .grid-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 2.2rem;
+        }
+
+        .method-card {
+            background: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 6px 14px rgba(0, 20, 0, 0.05);
+            transition: all 0.2s;
+            border: 1px solid #d9e8d3;
+            overflow: hidden;
+        }
+
+        .method-header {
+            background: #deefe0;
+            padding: 1rem 1.8rem;
+            border-bottom: 2px solid #bcddae;
+        }
+
+        .method-header h3 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #1a4a18;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .method-icon {
+            font-size: 1.8rem;
+        }
+
+        .duration-tag {
+            background: #f3fbf0;
+            font-size: 0.8rem;
+            font-weight: normal;
+            padding: 0.2rem 0.9rem;
+            border-radius: 30px;
+            color: #2d6a2b;
+            border: 1px solid #b1d4a3;
+            margin-left: 0.5rem;
+        }
+
+        .method-body {
+            padding: 1.4rem 1.8rem 1.8rem;
+        }
+
+        .sub-section {
+            margin-top: 1rem;
+        }
+
+        .sub-section h4 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #2c5e2a;
+            margin-bottom: 0.6rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-left: 4px solid #86bf7c;
+            padding-left: 12px;
+        }
+
+        .activity-steps, .terms-list, .teacher-role {
+            background: #f9fff7;
+            padding: 0.8rem 1.2rem;
+            border-radius: 1rem;
+            margin: 0.8rem 0;
+            list-style-position: inside;
+        }
+
+        .activity-steps li, .teacher-role li {
+            margin: 0.5rem 0;
+            line-height: 1.4;
+        }
+
+        .terms-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            list-style: none;
+            background: #eef4ea;
+        }
+
+        .terms-list li {
+            background: white;
+            border-radius: 40px;
+            padding: 0.3rem 1rem;
+            font-weight: 500;
+            font-family: monospace;
+            font-size: 0.9rem;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+            border: 1px solid #bdd5b3;
+        }
+
+        .sample-questions {
+            background: #eef2e3;
+            border-radius: 1rem;
+            padding: 1rem 1.4rem;
+            margin-top: 1rem;
+        }
+
+        .sample-questions p {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        hr {
+            margin: 0.6rem 0;
+            border-color: #cce0c4;
+        }
+
+        footer {
+            margin-top: 2.5rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #4f6b49;
+            border-top: 1px solid #d4e4ce;
+            padding-top: 1.5rem;
+        }
+
+        @media (max-width: 680px) {
+            body {
+                padding: 0.8rem;
+            }
+            .container {
+                padding: 1rem;
+            }
+            .method-header h3 {
+                font-size: 1.3rem;
+            }
+        }
+
+        .key-terms-glossary {
+            background: #f5f9f2;
+            border-radius: 1.2rem;
+            margin-top: 2rem;
+            padding: 1rem 1.6rem;
+        }
+        .key-terms-glossary h4 {
+            font-size: 1.3rem;
+            color: #1f4d1d;
+        }
+        .glossary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+            gap: 0.7rem;
+            margin-top: 0.8rem;
+        }
+        .glossary-item {
+            background: white;
+            border-radius: 20px;
+            padding: 0.4rem 0.8rem;
+            font-size: 0.85rem;
+            border: 1px solid #cbe2c2;
+        }
+        .glossary-item strong {
+            color: #1e621c;
+        }
+        .btn-extra {
+            background: #e1f0db;
+            display: inline-block;
+            border-radius: 30px;
+            padding: 0.2rem 1rem;
+            font-size: 0.75rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="title-section">
+            <h1>🧬 Genetics: Student-Centred Learning</h1>
+            <h2>Form Four Biology (Tanzania Syllabus) – Pwani Mchangani Secondary School</h2>
+            <p style="margin-top: 6px; color: #3d6b3a;">Prepared for: <strong>Mr. Mmanga</strong> | Active, discovery & collaborative methods</p>
+        </div>
+        <div class="school-badge">
+            📍 Pwani Mchangani Sec | TIE Curriculum 2024
+        </div>
+    </div>
+
+    <div class="syllabus-note">
+        🧪 <strong>Tanzania Form 4 Biology (Genetics concept):</strong> Students should be able to explain the concept of genetics, define key genetic terms (gene, allele, dominant, recessive, genotype, phenotype, homozygous, heterozygous, etc.), and apply Mendelian principles. The following student-centred strategies foster engagement, critical thinking, and peer learning.
+    </div>
+
+    <div class="grid-methods">
+        <!-- METHOD 1: JIGSAW PUZZLE -->
+        <div class="method-card">
+            <div class="method-header">
+                <h3><span class="method-icon">🧩</span> Jigsaw Expert Groups <span class="duration-tag">2 lessons (80 mins)</span></h3>
+            </div>
+            <div class="method-body">
+                <div class="sub-section">
+                    <h4>📌 Learning Intent</h4>
+                    <p>Students collaboratively unpack core genetic terminology and teach peers — promoting ownership and communication.</p>
+                </div>
+                <div class="sub-section">
+                    <h4>👥 Student Activities</h4>
+                    <ul class="activity-steps">
+                        <li><strong>Step 1 (Home groups):</strong> Divide class into "home groups" of 4-5 students.</li>
+                        <li><strong>Step 2 (Expert groups):</strong> Each student from home groups moves to an expert group focusing on one topic: <br> 
+                        (A) Basic terms: Gene, allele, locus | (B) Dominant/Recessive | (C) Genotype vs Phenotype | (D) Homozygous/Heterozygous & Punnett squares.</li>
+                        <li><strong>Step 3:</strong> Expert groups read short notes, create mini-posters or examples, and practice explaining.</li>
+                        <li><strong>Step 4:</strong> Return to home groups, each expert teaches their topic for 5-7 mins using posters/diagrams.</li>
+                        <li><strong>Step 5:</strong> Groups create a combined glossary + solve a simple monohybrid cross problem together.</li>
+                    </ul>
+                </div>
+                <div class="sub-section">
+                    <h4>🧑‍🏫 Teacher Role (Facilitator)</h4>
+                    <ul class="teacher-role">
+                        <li>Provide short reading cards and structured templates.</li>
+                        <li>Monitor expert groups, clarify misconceptions (e.g., difference between gene and allele).</li>
+                        <li>Wrap-up with whole-class concept map using students' outputs.</li>
+                    </ul>
+                </div>
+                <div class="sample-questions">
+                    <p>🔍 <strong>Key terms students will master:</strong> Gene, Allele, Locus, Dominant, Recessive, Genotype, Phenotype, Homozygous, Heterozygous.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- METHOD 2: GENETICS CARD SORT + PUNNETT CHALLENGE -->
+        <div class="method-card">
+            <div class="method-header">
+                <h3><span class="method-icon">🃟</span> Genetics Domino & Card Sort <span class="duration-tag">1 lesson (40 mins)</span></h3>
+            </div>
+            <div class="method-body">
+                <div class="sub-section">
+                    <h4>🎯 Concept & Terminology Match</h4>
+                    <p>Use prepared cards with genetic terms, definitions, examples and Punnett square scenarios. Students work in pairs to match and justify.</p>
+                </div>
+                <div class="sub-section">
+                    <h4>📋 Activity Flow</h4>
+                    <ul class="activity-steps">
+                        <li><strong>Round 1 - Match it:</strong> Each pair receives a set of 12-15 cards (term + definition + example). Match them correctly in 10 minutes.</li>
+                        <li><strong>Round 2 - True or False alley:</strong> Teacher displays statements like “Heterozygous means two different alleles” → students use thumbs up/down and explain.</li>
+                        <li><strong>Round 3 - Punnett Square relay:</strong> Small groups solve a monohybrid cross (e.g., plant height: Tt × tt) on mini whiteboards.</li>
+                        <li>Gallery walk: Stick solutions on walls; feedback from classmates.</li>
+                    </ul>
+                </div>
+                <div class="sub-section">
+                    <h4>🧑‍🏫 Teacher's role</h4>
+                    <ul class="teacher-role">
+                        <li>Prepare card sets (laminate for reuse).</li>
+                        <li>Use formative questioning: “If an organism shows a recessive trait, what must its genotype be?”</li>
+                        <li>Address common confusions between allele and gene.</li>
+                    </ul>
+                </div>
+                <div class="sample-questions">
+                    <p>💡 <strong>Sample prompt for discussion:</strong> "If brown eyes (B) are dominant over blue (b), can two brown-eyed parents have a blue-eyed child? Explain using genotype."</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- METHOD 3: MODELING WITH BEANS / SIMULATION (INQUIRY) -->
+        <div class="method-card">
+            <div class="method-header">
+                <h3><span class="method-icon">🫘</span> Hands-on Modelling: "Gene Pool with Beans" <span class="duration-tag">1 lesson (80 min)</span></h3>
+            </div>
+            <div class="method-body">
+                <div class="sub-section">
+                    <h4>🧬 Discovery of segregation & alleles</h4>
+                    <p>Using two colours of beans/buttons to represent alleles, students simulate random fertilization and record offspring phenotypes.</p>
+                </div>
+                <div class="sub-section">
+                    <h4>🧪 Student-centred procedure</h4>
+                    <ul class="activity-steps">
+                        <li>Each student gets two paper bags (female & male gametes). In each bag: 2 red beans (R) and 2 white beans (r) representing heterozygous parents (Rr).</li>
+                        <li>Without looking, pick one bean from each bag → combine to form offspring genotype (RR, Rr, or rr).</li>
+                        <li>Record tally of genotypes & phenotypes (if red = dominant round seeds, white = wrinkled).</li>
+                        <li>Combine class data and compare with expected 3:1 ratio (Mendel's law).</li>
+                        <li>Discuss: “Why do we get approximately 3:1? How does this relate to allele segregation?”</li>
+                    </ul>
+                </div>
+                <div class="sub-section">
+                    <h4>📖 Links to Terminology</h4>
+                    <ul class="terms-list">
+                        <li>Gene (seed shape)</li><li>Allele (R or r)</li><li>Homozygous (RR or rr)</li>
+                        <li>Heterozygous (Rr)</li><li>Dominant</li><li>Recessive</li><li>Phenotype</li><li>Genotype ratio</li>
+                    </ul>
+                </div>
+                <div class="sample-questions">
+                    <p>📝 <strong>Reflection prompt:</strong> "How does the bean simulation illustrate Mendel's Law of Segregation? Identify which terms you applied."</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- METHOD 4: THINK-PAIR-SHARE + CASE STUDIES (SICKLE CELL TRAIT) -->
+        <div class="method-card">
+            <div class="method-header">
+                <h3><span class="method-icon">🧬🔬</span> Real-World Inquiry: Sickle Cell & Genetic Variation <span class="duration-tag">40 min + extended discussion</span></h3>
+            </div>
+            <div class="method-body">
+                <div class="sub-section">
+                    <h4>🌍 Contextualising genetics (Tanzania context)</h4>
+                    <p>Students explore sickle cell trait as an example of alleles, codominance/ incomplete dominance, and natural selection.</p>
+                </div>
+                <div class="sub-section">
+                    <h4>🤝 Think-Pair-Share structure</h4>
+                    <ul class="activity-steps">
+                        <li><strong>Think (3 min):</strong> Individual reading of a short passage about sickle cell anemia: HbA (normal) and HbS (sickle) alleles. Task: identify which terms (genotype, phenotype, homozygous, heterozygous) apply.</li>
+                        <li><strong>Pair (5 min):</strong> Discuss with partner: Why are individuals with HbA/HbS (heterozygous) resistant to malaria? What does this tell about dominant/recessive?</li>
+                        <li><strong>Share:</strong> Pairs present one insight to class; teacher clarifies incomplete dominance / codominance (sickle cell trait).</li>
+                        <li>Use a Punnett square to show cross between two carriers (HbA/HbS × HbA/HbS) and predict offspring.</li>
+                    </ul>
+                </div>
+                <div class="sub-section">
+                    <h4>📌 Target Terms in Action</h4>
+                    <div class="glossary-grid" style="grid-template-columns: repeat(auto-fill,minmax(160px,1fr));">
+                        <div class="glossary-item"><strong>Allele</strong> – HbA, HbS</div>
+                        <div class="glossary-item"><strong>Heterozygous advantage</strong></div>
+                        <div class="glossary-item"><strong>Genotype</strong> – HbA/HbA, HbA/HbS, HbS/HbS</div>
+                        <div class="glossary-item"><strong>Phenotype</strong> – normal, sickle cell trait, sickle cell disease</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- METHOD 5: STATIONS (ROTATION) – GENETICS TERMS LAB -->
+        <div class="method-card">
+            <div class="method-header">
+                <h3><span class="method-icon">🔄</span> Learning Stations: Genetics Carnival <span class="duration-tag">1 double lesson (80 min)</span></h3>
+            </div>
+            <div class="method-body">
+                <div class="sub-section">
+                    <h4>🎪 Station rotation to reinforce definitions, crosses & vocabulary</h4>
+                    <p>Groups rotate every 10–12 minutes, each station has a short, interactive task.</p>
+                </div>
+                <ul class="activity-steps">
+                    <li><strong>Station 1: Terminologist Corner</strong> – Match each term (gene, allele, dominant, recessive) to definition and draw a simple diagram (chromosome with alleles).</li>
+                    <li><strong>Station 2: Punnett Square builder</strong> – Given parental genotypes (e.g., BB × Bb), complete the square & determine genotypic/phenotypic ratio.</li>
+                    <li><strong>Station 3: “What am I?” riddles</strong> – Cards with clues: “I am the set of genes an organism carries” (Genotype); “I am the observable trait” (Phenotype). Students guess and provide examples.</li>
+                    <li><strong>Station 4: Error analysis</strong> – Show a wrong Punnett square or mismatched definition; students correct & explain reasoning.</li>
+                    <li><strong>Station 5: Quick Quiz</strong> – 5 multiple-choice questions on basic genetics terms (self-check with answer key).</li>
+                </ul>
+                <div class="sample-questions" style="margin-top:0.5rem">
+                    <p>📋 <strong>Example station challenge:</strong> "If T = tall and t = short, what is the genotype of a heterozygous tall plant? Draw alleles on chromosomes."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GLOSSARY OF KEY TERMS (REINFORCEMENT) -->
+    <div class="key-terms-glossary">
+        <h4>📖 Student-friendly glossary (Essential genetics terms – Form 4 Tanzania)</h4>
+        <div class="glossary-grid">
+            <div class="glossary-item"><strong>Genetics</strong> – The study of heredity and variation.</div>
+            <div class="glossary-item"><strong>Gene</strong> – A unit of heredity; segment of DNA that codes for a trait.</div>
+            <div class="glossary-item"><strong>Allele</strong> – Alternative form of a gene (e.g., T or t).</div>
+            <div class="glossary-item"><strong>Dominant allele</strong> – An allele that masks the presence of another allele; expressed in heterozygous condition.</div>
+            <div class="glossary-item"><strong>Recessive allele</strong> – Expressed only when two copies are present (homozygous).</div>
+            <div class="glossary-item"><strong>Genotype</strong> – Genetic makeup (allele combination) of an individual.</div>
+            <div class="glossary-item"><strong>Phenotype</strong> – Observable physical/ physiological trait.</div>
+            <div class="glossary-item"><strong>Homozygous</strong> – Having two identical alleles for a gene (e.g., RR, rr).</div>
+            <div class="glossary-item"><strong>Heterozygous</strong> – Having two different alleles (e.g., Rr).</div>
+            <div class="glossary-item"><strong>Monohybrid cross</strong> – A genetic cross involving one trait.</div>
+            <div class="glossary-item"><strong>Punnett square</strong> – Diagram predicting offspring genotypes.</div>
+            <div class="glossary-item"><strong>Segregation</strong> – Separation of alleles during gamete formation.</div>
+        </div>
+        <div class="btn-extra" style="margin-top:12px; background:#cae3c1;">📘 Aligned with TIE Form 4 Syllabus (Concept of genetics + genetic terms)</div>
+    </div>
+
+    <!-- teacher tips & additional strategies for differentiation -->
+    <div style="background:#e6f2e2; border-radius: 1.2rem; margin-top: 2rem; padding: 1rem 1.5rem;">
+        <h4 style="display: flex; gap: 8px; align-items: center;">💡 <span>Facilitator notes for Mr. Mmanga – Maximising student engagement</span></h4>
+        <ul style="margin-left: 1.2rem; margin-top: 8px;">
+            <li>✅ Use <strong>local examples</strong> (e.g., maize seed colour, coat colour in local cattle) to explain dominance.</li>
+            <li>✅ After each method, ask students to create <strong>one-minute summaries</strong> using at least 5 genetic terms.</li>
+            <li>✅ For mixed-ability classes: provide sentence starters for ELL/struggling readers; advanced learners can design dihybrid cross questions.</li>
+            <li>✅ Formative assessment: exit tickets – “Write three genetic terms you learned today and a short sentence for each.”</li>
+            <li>✅ Integrate simple ICT: if lab available, use PhET “Gene Machine” simulation or Mendelian Peas simulation as a station.</li>
+            <li>✅ Peer teaching boosts confidence; schedule a “Genetics vocabulary battle” (like Kahoot or quizizz – but group based).</li>
+        </ul>
+    </div>
+
+    <!-- Assessment idea & summary -->
+    <footer>
+        <p>📅 Pwani Mchangani Secondary School – Biology Department (Form Four) <br> 
+        ➕ These student-centred strategies encourage active learning, cooperative discussion, and deep understanding of genetics terminology and Mendelian principles.<br>
+        ✨ Prepared for facilitating competence-based curriculum (CBC) – Tanzania. Let learners explore, question, and discover genetics!</p>
+        <p style="margin-top: 0.8rem;">🧑‍🏫 <strong>Method summary:</strong> Jigsaw, Card sort + Punnett relay, Bean simulation, Real-world sickle cell case, Station rotations. All methods emphasise student voice & collaboration.</p>
+    </footer>
+</div>
+</body>
+</html>
+```
